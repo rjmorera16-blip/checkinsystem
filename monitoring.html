@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CheckIn+ - Room Monitoring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+  <script src="advanced.js"></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <!-- Logo -->
+      <div class="sidebar-logo">
+        <h2>CheckIn+</h2>
+      </div>
+
+      <!-- Navigation Menu -->
+      <nav class="sidebar-menu">
+        <li>
+          <a href="dashboard.html">
+            <span style="font-size: 1.25rem;">📊</span>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="monitoring.html" class="active">
+            <span style="font-size: 1.25rem;">📡</span>
+            <span>Room Monitoring</span>
+          </a>
+        </li>
+        <li>
+          <a href="roomlogs.html">
+            <span style="font-size: 1.25rem;">📋</span>
+            <span>Room Logs</span>
+          </a>
+        </li>
+        <li>
+          <a href="reports.html">
+            <span style="font-size: 1.25rem;">📈</span>
+            <span>Reports</span>
+          </a>
+        </li>
+        <li>
+          <a href="settings.html">
+            <span style="font-size: 1.25rem;">⚙️</span>
+            <span>Settings</span>
+          </a>
+        </li>
+      </nav>
+
+      <!-- Sidebar Footer -->
+      <div class="sidebar-footer">
+        <a href="index.html" class="btn btn-danger btn-small btn-block">
+          Logout
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-title">
+          <h1>Room Monitoring</h1>
+          <p class="header-subtitle">Real-time room status and occupancy tracking</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary btn-small">
+            🔄 Refresh
+          </button>
+          <button class="btn btn-secondary btn-small">
+            🔍 Filter
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <div class="content">
+        <!-- Filter Section -->
+        <section class="mb-4">
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <button class="btn btn-secondary btn-small" style="border-color: var(--accent-primary); color: var(--accent-primary);">
+              All Rooms (48)
+            </button>
+            <button class="btn btn-secondary btn-small">
+              Vacant (12)
+            </button>
+            <button class="btn btn-secondary btn-small">
+              Occupied (32)
+            </button>
+            <button class="btn btn-secondary btn-small">
+              Maintenance (4)
+            </button>
+          </div>
+        </section>
+
+        <!-- Room Monitoring Grid -->
+        <section class="monitoring-grid">
+          <!-- Room 101 - Occupied -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 101</div>
+              <div class="status-badge status-occupied">
+                <span class="status-indicator"></span>
+                Occupied
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>1st Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>2 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Check-in:</span>
+                <strong>10:30 AM</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Guest:</span>
+                <strong>John Doe</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 102 - Vacant -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 102</div>
+              <div class="status-badge status-vacant">
+                <span class="status-indicator"></span>
+                Vacant
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>1st Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>2 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Last Check-out:</span>
+                <strong>09:15 AM</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Cleanliness:</span>
+                <strong>Clean</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 103 - Occupied -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 103</div>
+              <div class="status-badge status-occupied">
+                <span class="status-indicator"></span>
+                Occupied
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>1st Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>3 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Check-in:</span>
+                <strong>08:45 AM</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Guest:</span>
+                <strong>Jane Smith</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 201 - Maintenance -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 201</div>
+              <div class="status-badge status-maintenance">
+                <span class="status-indicator"></span>
+                Maintenance
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>2nd Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>2 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Started:</span>
+                <strong>08:00 AM</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Issue:</span>
+                <strong>HVAC Repair</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 202 - Vacant -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 202</div>
+              <div class="status-badge status-vacant">
+                <span class="status-indicator"></span>
+                Vacant
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>2nd Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>2 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Last Check-out:</span>
+                <strong>Yesterday</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Cleanliness:</span>
+                <strong>Clean</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 203 - Occupied -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 203</div>
+              <div class="status-badge status-occupied">
+                <span class="status-indicator"></span>
+                Occupied
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>2nd Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>1 Person</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Check-in:</span>
+                <strong>Yesterday</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Guest:</span>
+                <strong>Mike Johnson</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 301 - Occupied -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 301</div>
+              <div class="status-badge status-occupied">
+                <span class="status-indicator"></span>
+                Occupied
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>3rd Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>4 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Check-in:</span>
+                <strong>07:30 AM</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Guest:</span>
+                <strong>Sarah Williams</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 302 - Vacant -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 302</div>
+              <div class="status-badge status-vacant">
+                <span class="status-indicator"></span>
+                Vacant
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>3rd Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>3 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Last Check-out:</span>
+                <strong>06:00 AM</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Cleanliness:</span>
+                <strong>Clean</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 303 - Occupied -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 303</div>
+              <div class="status-badge status-occupied">
+                <span class="status-indicator"></span>
+                Occupied
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>3rd Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>2 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Check-in:</span>
+                <strong>11:00 AM</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Guest:</span>
+                <strong>David Brown</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 304 - Maintenance -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 304</div>
+              <div class="status-badge status-maintenance">
+                <span class="status-indicator"></span>
+                Maintenance
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>3rd Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>2 Persons</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Started:</span>
+                <strong>09:00 AM</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Issue:</span>
+                <strong>Plumbing</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 305 - Vacant -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 305</div>
+              <div class="status-badge status-vacant">
+                <span class="status-indicator"></span>
+                Vacant
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>3rd Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>1 Person</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Last Check-out:</span>
+                <strong>2 days ago</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Cleanliness:</span>
+                <strong>Clean</strong>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-small btn-block mt-3">
+              View Details
+            </button>
+          </div>
+
+          <!-- Room 401 - Occupied -->
+          <div class="room-card">
+            <div class="room-card-header">
+              <div class="room-number">Room 401</div>
+              <div class="status-badge status-occupied">
+                <span class="status-indicator"></span>
+                Occupied
+              </div>
+            </div>
+            <div class="room-details">
+              <div class="room-detail-item">
+                <span>Floor:</span>
+                <strong>4th Floor</strong>
+              </div>
+              <div class="room-detail-item">
+                <span>Capacity:</span>
+                <strong>2 Persons</strong>
+              </div>

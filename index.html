@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CheckIn+ - Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <!-- Background blur effects -->
+    <div class="login-bg-blur"></div>
+    <div class="login-bg-blur"></div>
+
+    <!-- Login Card -->
+    <div class="login-card">
+      <!-- Logo Section -->
+      <div class="login-logo">
+        <h1>CheckIn+</h1>
+        <p class="login-subtitle">System-Integrated Room Logger and Monitoring Platform</p>
+      </div>
+
+      <!-- Login Form -->
+      <form class="login-form">
+        <!-- Email Input -->
+        <div class="input-group">
+          <label for="email">Email Address</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="Enter your email"
+            required
+          >
+        </div>
+
+        <!-- Password Input -->
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input 
+            type="password" 
+            id="password" 
+            name="password" 
+            placeholder="Enter your password"
+            required
+          >
+        </div>
+
+        <!-- Remember Me & Forgot Password -->
+        <div class="flex-between mb-3">
+          <label style="display: flex; align-items: center; cursor: pointer; font-size: 0.875rem; color: var(--text-secondary); font-weight: 400;">
+            <input type="checkbox" name="remember" style="margin-right: 0.5rem; cursor: pointer;">
+            Remember me
+          </label>
+          <a href="#" style="font-size: 0.875rem;">Forgot password?</a>
+        </div>
+
+        <!-- Login Button -->
+        <button type="submit" class="btn btn-primary btn-block mb-3">
+          Sign In
+        </button>
+
+        <!-- Sign Up Link -->
+        <p class="text-center" style="font-size: 0.875rem;">
+          Don't have an account? <a href="#">Create one</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="advanced.js"></script>
+</head>
+</html>

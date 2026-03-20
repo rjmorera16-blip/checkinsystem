@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CheckIn+ - Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+  <script src="advanced.js"></script>
+  <script src="settings.js"></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <!-- Logo -->
+      <div class="sidebar-logo">
+        <h2>CheckIn+</h2>
+      </div>
+
+      <!-- Navigation Menu -->
+      <nav class="sidebar-menu">
+        <li>
+          <a href="dashboard.html">
+            <span style="font-size: 1.25rem;">📊</span>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="monitoring.html">
+            <span style="font-size: 1.25rem;">📡</span>
+            <span>Room Monitoring</span>
+          </a>
+        </li>
+        <li>
+          <a href="roomlogs.html">
+            <span style="font-size: 1.25rem;">📋</span>
+            <span>Room Logs</span>
+          </a>
+        </li>
+        <li>
+          <a href="reports.html">
+            <span style="font-size: 1.25rem;">📈</span>
+            <span>Reports</span>
+          </a>
+        </li>
+        <li>
+          <a href="settings.html" class="active">
+            <span style="font-size: 1.25rem;">⚙️</span>
+            <span>Settings</span>
+          </a>
+        </li>
+      </nav>
+
+      <!-- Sidebar Footer -->
+      <div class="sidebar-footer">
+        <a href="index.html" class="btn btn-danger btn-small btn-block">
+          Logout
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-title">
+          <h1>Settings</h1>
+          <p class="header-subtitle">Manage system configuration and user preferences</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary btn-small">
+            💾 Save Changes
+          </button>
+          <button class="btn btn-secondary btn-small">
+            🔄 Reset
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <div class="content">
+        <!-- Settings Navigation Tabs -->
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); overflow-x: auto;">
+          <button class="settings-tab active" data-tab="profile" style="padding: 1rem 1.5rem; border: none; background: none; color: var(--text-secondary); cursor: pointer; border-bottom: 3px solid transparent; transition: all 0.3s ease; font-weight: 600;">
+            👤 Profile
+          </button>
+          <button class="settings-tab" data-tab="system" style="padding: 1rem 1.5rem; border: none; background: none; color: var(--text-secondary); cursor: pointer; border-bottom: 3px solid transparent; transition: all 0.3s ease; font-weight: 600;">
+            🔧 System
+          </button>
+          <button class="settings-tab" data-tab="notifications" style="padding: 1rem 1.5rem; border: none; background: none; color: var(--text-secondary); cursor: pointer; border-bottom: 3px solid transparent; transition: all 0.3s ease; font-weight: 600;">
+            🔔 Notifications
+          </button>
+          <button class="settings-tab" data-tab="security" style="padding: 1rem 1.5rem; border: none; background: none; color: var(--text-secondary); cursor: pointer; border-bottom: 3px solid transparent; transition: all 0.3s ease; font-weight: 600;">
+            🔒 Security
+          </button>
+          <button class="settings-tab" data-tab="integrations" style="padding: 1rem 1.5rem; border: none; background: none; color: var(--text-secondary); cursor: pointer; border-bottom: 3px solid transparent; transition: all 0.3s ease; font-weight: 600;">
+            🔗 Integrations
+          </button>
+        </div>
+
+        <!-- Profile Settings Tab -->
+        <section id="profile-tab" class="settings-section">
+          <h3 style="margin-bottom: 1.5rem;">User Profile</h3>
+          <div class="card" style="max-width: 600px;">
+            <div style="display: flex; align-items: center; gap: 2rem; margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-color);">
+              <div style="width: 100px; height: 100px; background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem;">
+                👤
+              </div>
+              <div>
+                <h4 style="margin-bottom: 0.5rem;">Admin User</h4>
+                <p style="color: var(--text-secondary); font-size: 0.875rem;">admin@checkinplus.com</p>
+                <button class="btn btn-secondary btn-small" style="margin-top: 0.5rem;">
+                  Change Avatar
+                </button>
+              </div>
+            </div>
+
+            <form style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="input-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" value="Admin User" placeholder="Enter full name">
+              </div>
+
+              <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" value="admin@checkinplus.com" placeholder="Enter email">
+              </div>
+
+              <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" value="+1 (555) 123-4567" placeholder="Enter phone number">
+              </div>
+
+              <div class="input-group">
+                <label for="role">User Role</label>
+                <select id="role">
+                  <option selected>System Administrator</option>
+                  <option>Manager</option>
+                  <option>Staff</option>
+                  <option>Viewer</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="department">Department</label>
+                <input type="text" id="department" value="Operations" placeholder="Enter department">
+              </div>
+
+              <div class="input-group">
+                <label for="timezone">Timezone</label>
+                <select id="timezone">
+                  <option selected>UTC-5 (Eastern Time)</option>
+                  <option>UTC-6 (Central Time)</option>
+                  <option>UTC-7 (Mountain Time)</option>
+                  <option>UTC-8 (Pacific Time)</option>
+                  <option>UTC+0 (GMT)</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">
+                Update Profile
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <!-- System Settings Tab -->
+        <section id="system-tab" class="settings-section" style="display: none;">
+          <h3 style="margin-bottom: 1.5rem;">System Configuration</h3>
+          <div class="card" style="max-width: 600px;">
+            <form style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="input-group">
+                <label for="systemname">System Name</label>
+                <input type="text" id="systemname" value="CheckIn+ Room Management" placeholder="Enter system name">
+              </div>
+
+              <div class="input-group">
+                <label for="maxrooms">Maximum Rooms</label>
+                <input type="number" id="maxrooms" value="48" placeholder="Enter maximum rooms">
+              </div>
+
+              <div class="input-group">
+                <label for="currency">Currency</label>
+                <select id="currency">
+                  <option selected>USD ($)</option>
+                  <option>EUR (€)</option>
+                  <option>GBP (£)</option>
+                  <option>JPY (¥)</option>
+                  <option>CAD (C$)</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="language">Language</label>
+                <select id="language">
+                  <option selected>English</option>
+                  <option>Spanish</option>
+                  <option>French</option>
+                  <option>German</option>
+                  <option>Chinese</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="checkouttime">Default Check-out Time</label>
+                <input type="time" id="checkouttime" value="11:00">
+              </div>
+
+              <div class="input-group">
+                <label for="checkintime">Default Check-in Time</label>
+                <input type="time" id="checkintime" value="15:00">
+              </div>
+
+              <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <input type="checkbox" id="maintenancemode" style="width: 20px; height: 20px; cursor: pointer;">
+                <label for="maintenancemode" style="cursor: pointer; margin: 0;">
+                  <strong>Maintenance Mode</strong>
+                  <p style="font-size: 0.875rem; margin-top: 0.25rem;">Disable system for maintenance</p>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">
+                Save System Settings
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <!-- Notifications Settings Tab -->
+        <section id="notifications-tab" class="settings-section" style="display: none;">
+          <h3 style="margin-bottom: 1.5rem;">Notification Preferences</h3>
+          <div class="card" style="max-width: 600px;">
+            <form style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <div>
+                  <strong>Email Notifications</strong>
+                  <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem;">Receive updates via email</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox" checked>
+                  <span class="toggle-slider"></span>
+                </label>
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <div>
+                  <strong>SMS Notifications</strong>
+                  <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem;">Receive alerts via SMS</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox" checked>
+                  <span class="toggle-slider"></span>
+                </label>
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <div>
+                  <strong>Check-in Alerts</strong>
+                  <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem;">Notify on guest check-in</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox" checked>
+                  <span class="toggle-slider"></span>
+                </label>
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <div>
+                  <strong>Check-out Alerts</strong>
+                  <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem;">Notify on guest check-out</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox" checked>
+                  <span class="toggle-slider"></span>
+                </label>
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <div>
+                  <strong>Maintenance Alerts</strong>
+                  <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem;">Notify on maintenance issues</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox" checked>
+                  <span class="toggle-slider"></span>
+                </label>
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <div>
+                  <strong>Daily Summary</strong>
+                  <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem;">Receive daily system summary</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox">
+                  <span class="toggle-slider"></span>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">
+                Save Notification Settings
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <!-- Security Settings Tab -->
+        <section id="security-tab" class="settings-section" style="display: none;">
+          <h3 style="margin-bottom: 1.5rem;">Security Settings</h3>
+          <div class="card" style="max-width: 600px;">
+            <form style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div style="padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px; border-left: 4px solid var(--accent-primary);">
+                <strong>Change Password</strong>
+                <div class="input-group" style="margin-top: 1rem; margin-bottom: 0;">
+                  <label for="currentpass">Current Password</label>
+                  <input type="password" id="currentpass" placeholder="Enter current password">
+                </div>
+              </div>
+
+              <div class="input-group">
+                <label for="newpass">New Password</label>
+                <input type="password" id="newpass" placeholder="Enter new password">
+              </div>
+
+              <div class="input-group">
+                <label for="confirmpass">Confirm Password</label>
+                <input type="password" id="confirmpass" placeholder="Confirm new password">
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <div>
+                  <strong>Two-Factor Authentication</strong>
+                  <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem;">Add extra security layer</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox">
+                  <span class="toggle-slider"></span>
+                </label>
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--bg-tertiary); border-radius: 8px;">
+                <div>
+                  <strong>Session Timeout</strong>
+                  <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem;">Auto-logout after inactivity</p>
+                </div>
+                <select style="max-width: 150px;">
